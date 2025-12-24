@@ -1,0 +1,17 @@
+{
+  "name": "fembot",
+  "version": "1.0.0",
+  "description": "DM-only Discord bot using Groq AI",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "discord.js": "^14.25.1",
+    "dotenv": "^17.2.3"
+  }
+}
